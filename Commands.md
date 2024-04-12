@@ -1,7 +1,5 @@
 ## Commands
 
-***
-
 /sierra alerts - Toggle receiving alert violations
 
 /sierra history [page] - Show recent action history
